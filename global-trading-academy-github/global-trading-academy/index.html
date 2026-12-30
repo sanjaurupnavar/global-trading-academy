@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global Trading Academy</title>
+<meta name="description" content="Forex market basics, chart reading, trading psychology and risk management, taught by Mr. Nilesh Nikam.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wdth,wght@75..125,400..800&display=swap">
+<style>
+:root{color-scheme:light;--night:#070f33;--deep:#0d1b58;--royal:#1a3df0;--gold:#ffc61a;--orange:#ff7a2f;--teal:#16c79a;--coral:#ff5257;--ink:#0a1238;--mist:#eef2ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:88px;scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:17px/1.55 "Anek Devanagari",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;font-stretch:112%;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.6vw,50px)}h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:64ch}img,video,svg{display:block;max-width:100%}a{color:inherit}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.band{padding-block:clamp(60px,8vw,108px)}
+.lead{font-size:19px;margin-top:16px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:8px 26px;border-radius:8px;background:var(--gold);color:var(--ink);font:700 18px/1.2 "Anek Devanagari",system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:background .15s}
+.btn:hover{background:#ffe07a}
+.btn.b{background:var(--royal);color:#fff}.btn.b:hover{background:var(--night)}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #ffffffb0}.btn.o:hover{background:#ffffff26}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--night);color:#fff;position:sticky;top:0;z-index:9}
+header .w{display:flex;align-items:center;gap:26px;min-height:74px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;line-height:1.1;margin-right:auto}
+.brand img{height:42px;width:auto}
+nav{display:flex;gap:24px}nav a{text-decoration:none;padding:10px 0;border-bottom:3px solid transparent}
+nav a:hover,nav a.on{border-color:var(--gold)}
+header .btn{min-height:44px;padding:4px 18px;font-size:16px}
+#menu{display:none;width:44px;height:44px;background:none;border:0;color:#fff;padding:8px;cursor:pointer}
+@media(max-width:900px){#menu{display:block}header .w{gap:10px}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--night);flex-direction:column;gap:0;padding:4px 20px 18px}nav.open{display:flex}nav a{padding:12px 0;border-bottom:1px solid #ffffff2e}}
+@media(max-width:430px){.brand span{display:none}}
+</style>
+<header><div class="w">
+  <a class="brand" href="#top"><img src="logo.png" alt="GTA" width="393" height="150"><span>Global Trading<br>Academy</span></a>
+  <nav id="nav" aria-label="Main"><a href="#sessions">Market hours</a><a href="#learn">What you learn</a><a href="#practice">Practice</a><a href="#masterclass">Masterclass</a><a href="#mentor">Mentor</a></nav>
+  <a class="btn" href="#register">Register</a>
+  <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+
+<main id="top">
+<style>
+.hero{position:relative;overflow:clip;color:#fff;background:linear-gradient(115deg,var(--night) 20%,#1230b8 78%,#2a53ff)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;-webkit-mask:linear-gradient(90deg,#0003 38%,#000 60%);mask:linear-gradient(90deg,#0003 38%,#000 60%)}
+.hero .g{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:20px;align-items:end;width:auto;padding-left:max(20px,(100vw - 1200px)/2)}
+.hero .t{align-self:center;padding-block:clamp(44px,6vw,92px)}
+.hero h1{font-size:clamp(39px,5.1vw,64px)}
+.hero .mr{font-size:23px;font-weight:700;color:var(--gold);margin-bottom:14px}
+.hero .lead{max-width:40ch;font-size:20px}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero figure{margin:0;position:relative;max-width:820px;justify-self:end;width:100%;padding-top:34px}
+.hero figure::before{content:"";position:absolute;width:74%;aspect-ratio:1;border-radius:50%;left:12%;top:3%;background:linear-gradient(160deg,#ffe15a,var(--gold) 45%,var(--orange))}
+.hero figure img{position:relative;width:100%;height:auto;transform:scaleX(-1)}
+.hero figcaption{position:absolute;left:0;bottom:26px;background:var(--gold);color:var(--ink);font-weight:800;font-size:clamp(20px,2.1vw,27px);line-height:1.15;padding:12px 20px 9px;border-radius:8px}
+.hero small{position:absolute;left:max(20px,(100vw - 1200px)/2);bottom:12px;font-size:13px;color:#ffffffc4}
+@media(max-width:820px){.hero canvas{-webkit-mask:linear-gradient(#0004 45%,#000 65%);mask:linear-gradient(#0004 45%,#000 65%)}.hero .g{grid-template-columns:minmax(0,1fr);padding:0}.hero .t{padding:44px 20px 10px}.hero figcaption{left:20px;bottom:20px}.hero small{position:static;display:block;padding:8px 20px;background:var(--night)}}
+</style>
+<section class="hero"><canvas id="sky" aria-hidden="true"></canvas>
+  <div class="g"><div class="t">
+    <p class="mr" lang="mr">आज शिका, उद्या ट्रेड करा</p>
+    <h1>Learn to read the forex market before you trade it</h1>
+    <p class="lead">Classroom sessions and live webinars on charts, discipline and risk.</p>
+    <div class="acts"><a class="btn" href="#register">Register on WhatsApp</a><a class="btn o" href="https://t.me/+RW-AwqvEdgo5NDBl" target="_blank" rel="noopener">Join Telegram</a></div>
+  </div>
+  <figure><img src="mentor.webp" width="760" height="614" alt="Mr. Nilesh Nikam seated in an armchair, wearing a blue suit"><figcaption>Mr. Nilesh Nikam</figcaption></figure></div>
+  <small>Background chart is an illustration, not market data.</small>
+</section>
+
+<style>
+.ses{background:var(--deep);color:#fff}
+.ses .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.clock{font-size:clamp(34px,5vw,54px);font-weight:800;line-height:1;font-variant-numeric:tabular-nums;color:var(--gold)}
+.clock span{display:block;font-size:16px;font-weight:500;color:#fff;margin-top:6px}
+#lanes{margin-top:36px;position:relative}
+.lane{display:grid;grid-template-columns:150px minmax(0,1fr) 170px;gap:18px;align-items:center;padding:11px 0}
+.lane b{font-size:19px;line-height:1.2}.lane b span{display:block;font-size:15px;font-weight:500}
+.lane .st{font-size:15px;text-align:right}
+.trk{position:relative;height:38px;background:#ffffff17;border-radius:4px;overflow:hidden}
+.trk i{position:absolute;inset-block:0;border-radius:4px;opacity:.5}.open .trk i{opacity:1}
+.trk u{position:absolute;inset-block:0;width:3px;background:#fff}
+.open b span{color:var(--gold);font-weight:700}
+.axis{display:grid;grid-template-columns:150px minmax(0,1fr) 170px;gap:18px;font-size:14px}
+.axis div{display:flex;justify-content:space-between;grid-column:2}
+.ses .n{font-size:15px;margin-top:22px}
+@media(max-width:700px){.lane{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}.lane .trk{grid-column:1/-1;grid-row:2;height:30px}.axis{display:block}}
+</style>
+<section class="band ses" id="sessions"><div class="w">
+  <div class="top"><div><h2>Which market is open now?</h2><p class="lead">Currency trading follows the sun. These are the four main sessions in Indian time.</p></div>
+  <div class="clock"><time id="now"></time><span>Indian Standard Time</span></div></div>
+  <div id="lanes"></div>
+  <div class="axis"><div><span>12 am</span><span>6 am</span><span>12 pm</span><span>6 pm</span><span>12 am</span></div></div>
+  <p class="n">Usual session hours, adjusted for daylight saving. Public holidays are not shown.</p>
+</div></section>
+
+<style>
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(32px,4vw,52px);border-radius:14px;overflow:hidden}
+.tiles div{padding:28px 24px 34px;min-height:270px;display:flex;flex-direction:column;color:var(--ink)}
+.tiles svg{width:84px;height:84px;margin-bottom:auto}
+.tiles h3{margin-top:24px}.tiles p{margin-top:8px}
+.tiles div:nth-child(1){background:var(--royal);color:#fff}.tiles div:nth-child(2){background:var(--teal)}.tiles div:nth-child(3){background:var(--gold)}.tiles div:nth-child(4){background:var(--orange)}
+@media(max-width:960px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.tiles{grid-template-columns:minmax(0,1fr)}.tiles div{min-height:210px}}
+</style>
+<section class="band" id="learn"><div class="w">
+  <h2>Four skills, one syllabus</h2>
+  <div class="tiles">
+    <div><svg viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="5"><circle cx="42" cy="42" r="34"/><path d="M8 42h68M42 8c-22 20-22 48 0 68M42 8c22 20 22 48 0 68"/></svg><h3>Forex market basics</h3><p>How the forex market works and what moves a currency.</p></div>
+    <div><svg viewBox="0 0 84 84" fill="currentColor"><path d="M14 26h14v34H14zM19 14h4v56h-4zM36 38h14v28H36zM41 24h4v52h-4zM58 16h14v30H58zM63 6h4v54h-4z"/></svg><h3>Chart reading</h3><p>The fundamentals of market and chart analysis.</p></div>
+    <div><svg viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 76V62c-12-6-18-16-18-27C10 19 23 8 40 8s28 11 29 26l7 13h-8v12c0 4-3 6-7 6h-8v11"/><path d="M27 38h8l5-12 7 22 4-10h7"/></svg><h3>Trading psychology</h3><p>Building discipline and the right trading mindset.</p></div>
+    <div><svg viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M42 7 72 18v22c0 18-12 30-30 37C24 70 12 58 12 40V18z"/><path d="m28 41 10 11 19-22"/></svg><h3>Risk management</h3><p>Understanding risk and trading responsibly.</p></div>
+  </div>
+</div></section>
+
+<style>
+.lab{background:var(--night);color:#fff}
+.lab .two{margin-top:40px;align-items:stretch;gap:24px}
+.box{background:var(--deep);border-radius:14px;padding:clamp(18px,2.6vw,30px);display:flex;flex-direction:column}
+.box svg{width:100%;height:250px;margin:12px 0}
+.box svg text{font:600 15px "Anek Devanagari",sans-serif;fill:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips button{min-height:44px;padding:6px 14px;border:0;border-radius:8px;background:#ffffff1f;color:#fff;font:600 16px "Anek Devanagari",sans-serif;cursor:pointer}
+.chips button:hover{background:#ffffff38}.chips button[aria-pressed=true]{background:var(--gold);color:var(--ink)}
+.box label{font-weight:700}.box input{width:100%;height:44px;margin:0;accent-color:var(--gold)}
+.box .say{min-height:4.7em}
+.quiz{margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 36px;align-items:center}
+.quiz svg{height:220px}.quiz .chips{margin-top:14px}
+.chips button.yes{background:var(--teal);color:var(--ink);opacity:1}.chips button.no{background:var(--coral);color:var(--ink)}
+.quiz .say{margin-top:14px;min-height:3.2em}
+@media(max-width:820px){.quiz{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band lab" id="practice"><div class="w">
+  <h2>Practise reading charts here</h2><p class="lead">Every chart starts with one candle. Build one, meet the common patterns, then test yourself.</p>
+  <div class="two">
+    <div class="box"><h3>Build a candle</h3><svg id="candle" role="img" aria-label="A candle that changes with the closing price"></svg>
+      <label for="close">Move the closing price</label><input id="close" type="range" min="10" max="90" value="74"><p class="say" id="say" aria-live="polite"></p></div>
+    <div class="box"><h3>Meet the patterns</h3><div class="chips" id="pats"></div><svg id="pat" role="img" aria-label="Candlestick pattern"></svg><p class="say" id="patsay" aria-live="polite"></p></div>
+  </div>
+  <div class="box quiz"><svg id="qsvg" role="img" aria-label="Quiz chart"></svg><div><h3 id="qh">Which pattern ends this chart?</h3><div class="chips" id="qopts"></div><p class="say" id="qsay" aria-live="polite"></p><button class="btn" id="qnext">Next chart</button></div></div>
+</div></section>
+
+<style>
+.mc{background:linear-gradient(120deg,var(--orange),var(--gold))}
+.mc .g{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center}
+.mc video{width:100%;aspect-ratio:478/850;border-radius:14px;background:var(--night)}
+.mk{list-style:none;padding:0;margin:30px 0 0;font-size:clamp(25px,3.2vw,38px);font-weight:800;line-height:1.15}
+.mk li{padding:13px 0;border-top:2px solid var(--ink)}
+@media(max-width:760px){.mc .g{grid-template-columns:minmax(0,1fr)}.mc video{max-width:340px;margin-inline:auto}}
+</style>
+<section class="band mc" id="masterclass"><div class="w g">
+  <video id="film" controls playsinline preload="none" poster="masterclass.jpg" src="masterclass.mp4" aria-label="Clip from the Fx Masterclass"></video>
+  <div><h2>Inside the Fx Masterclass</h2><p class="lead">A full room and charts on the big screen. Watch 25 seconds from the session.</p>
+  <ul class="mk"><li>Forex trading</li><li>Gold market</li><li>Silver market</li><li>Currency market</li><li>Guided chart sessions</li></ul></div>
+</div></section>
+
+<style>
+.risk .two{align-items:center}
+.risk label{display:flex;justify-content:space-between;font-weight:700;margin-top:20px}
+.risk input{width:100%;height:44px;margin:0;accent-color:var(--royal)}
+.sim{background:var(--mist);border-radius:14px;padding:clamp(18px,2.6vw,30px)}
+.sim svg{width:100%;height:270px}.sim svg text{font:600 14px "Anek Devanagari",sans-serif;fill:var(--ink)}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+.res b{display:block;font-size:clamp(27px,3.6vw,42px);line-height:1.1;font-weight:800;color:var(--royal)}.res div+div b{color:#c81e2c}
+.risk .n{font-size:15px;margin-top:10px}
+</style>
+<section class="band risk"><div class="w two">
+  <div><h2>See what a losing run costs</h2><p class="lead">Losing runs happen to everyone. The amount you risk on each trade decides whether you can come back.</p>
+    <label for="rk">Risk on each trade<output id="rko"></output></label><input id="rk" type="range" min="0.5" max="10" step="0.5" value="5">
+    <label for="ls">Losses in a row<output id="lso"></output></label><input id="ls" type="range" min="1" max="20" value="10"></div>
+  <div class="sim"><div class="res"><div><b id="left"></b>left from ₹1,00,000</div><div><b id="need"></b>gain needed to recover</div></div>
+    <svg id="curve" role="img" aria-label="Account balance after each loss"></svg><p class="n">Each loss is a percentage of the balance at that point. Arithmetic example, before charges.</p></div>
+</div></section>
+
+<style>
+.men{background:linear-gradient(140deg,var(--royal),var(--deep) 60%,var(--night));color:#fff}
+.men dl{margin:0;align-self:end}.men dl div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid #ffffff55}
+.men dt{color:var(--gold)}.men dd{margin:0;font-weight:600}
+.pics{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:clamp(36px,5vw,60px)}
+.pics button{padding:0;border:0;background:none;color:#fff;font:inherit;text-align:left;cursor:zoom-in}
+.pics img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;margin-bottom:10px}
+dialog{border:0;padding:0;background:none;max-width:min(1080px,94vw)}dialog::backdrop{background:#070f33e6}
+dialog img{border-radius:8px;max-height:80vh;width:auto;margin-inline:auto}dialog .btn{margin:14px auto 0;display:flex}
+@media(max-width:700px){.pics{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band men" id="mentor"><div class="w">
+  <div class="two"><div><h2>Taught by Mr.&nbsp;Nilesh&nbsp;Nikam</h2><p class="lead">He trains new traders in classroom groups, masterclasses and live online webinars.</p></div>
+  <dl><div><dt>Education</dt><dd>MCom, GDC&amp;A</dd></div><div><dt>Certification</dt><dd>Certified Mind Trainer</dd></div><div><dt>Teaches</dt><dd>Forex market and chart analysis</dd></div></dl></div>
+  <div class="pics"><button data-zoom><img src="class-1.jpg" width="1080" height="796" alt="Seven people around a table of monitors showing price charts">Working through charts together</button>
+  <button data-zoom><img src="class-2.jpg" width="738" height="548" alt="Students with notebooks seated around a classroom table">A classroom batch</button></div>
+</div></section>
+<dialog id="zoom" aria-label="Photo"><img alt=""><button class="btn" id="shut">Close photo</button></dialog>
+
+<style>
+.reg{background:var(--gold)}
+.reg form{background:#fff;padding:clamp(20px,3vw,34px);border-radius:14px;display:grid;gap:18px}
+.reg label{display:grid;gap:6px;font-weight:700}
+.reg input,.reg select{font:inherit;font-weight:400;height:50px;padding:0 12px;border:1.5px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);width:100%}
+.reg form p{font-size:15px}.reg .btn.d{background:var(--ink);color:#fff;margin-top:22px}.reg .btn.d:hover{background:var(--royal)}
+</style>
+<section class="band reg" id="register"><div class="w two">
+  <div><h2>Ask for the next batch</h2><p class="lead">Fill in three details and WhatsApp opens with your message ready to send. The academy replies with dates, timings and fees.</p>
+    <p class="lead">WhatsApp <a href="https://wa.me/919096699648"><b>90966 99648</b></a></p>
+    <a class="btn d" href="https://t.me/+RW-AwqvEdgo5NDBl" target="_blank" rel="noopener">Join us on Telegram</a></div>
+  <form id="form">
+    <label for="name">Your name<input id="name" autocomplete="name" maxlength="60"></label>
+    <label for="level">Trading experience<select id="level"><option>I am new to trading</option><option>I have started, but need guidance</option><option>I trade regularly</option></select></label>
+    <label for="want">I want to learn<select id="want"><option>Forex trading</option><option>Gold and silver</option><option>Currency market</option><option>Not sure yet</option></select></label>
+    <a class="btn b" id="send" href="https://wa.me/919096699648" target="_blank" rel="noopener">Continue in WhatsApp</a>
+    <p>Nothing is sent until you press send in WhatsApp.</p>
+  </form>
+</div></section>
+
+<style>
+.faq .w,footer .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,5vw,72px)}
+details{border-top:2px solid var(--ink)}details:last-child{border-bottom:2px solid var(--ink)}
+summary{cursor:pointer;font-weight:700;font-size:20px;padding:16px 0}details p{padding-bottom:20px}
+footer{background:var(--night);color:#fff;padding-block:48px 100px}
+footer img{height:64px;width:auto;margin-bottom:12px}footer p{font-size:15px;max-width:76ch}footer p+p{margin-top:12px}
+.dock{position:fixed;right:16px;bottom:16px;z-index:8;display:flex;gap:10px}
+.dock a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:6px 18px;border-radius:24px;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 0 0 2px #fff}
+.dock a:first-child{background:#0b7a43}.dock a:last-child{background:#0b6fa8}.dock a:hover{background:var(--night)}
+@media(max-width:820px){.faq .w,footer .w{grid-template-columns:minmax(0,1fr)}.dock{inset-inline:0;bottom:0;gap:0}.dock a{flex:1;border-radius:0;min-height:54px;box-shadow:none}}
+</style>
+<section class="band faq" id="questions"><div class="w">
+  <h2>Before you join</h2>
+  <div>
+    <details open><summary>Can I join with no experience?</summary><p>Yes. The syllabus starts with how the forex market works, then moves to charts, psychology and risk.</p></details>
+    <details><summary>Will I be guaranteed a profit?</summary><p>No. Nobody can guarantee returns. Trading can lose you money, including everything you put in.</p></details>
+    <details><summary>Do you give investment advice or tips?</summary><p>No. Classes are for education only. For advice on your own money, speak to a SEBI-registered investment adviser.</p></details>
+    <details><summary>Is forex trading allowed in India?</summary><p>Only within limits. Residents must deal through authorised persons, for permitted purposes, and trade electronically only on RBI-authorised platforms or recognised exchanges. Many overseas forex apps are not authorised. Check the <a href="https://www.rbi.org.in">RBI website</a>, including its Alert List, before opening any account.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="w">
+  <div><img src="logo.png" alt="GTA" width="393" height="150"><b>Global Trading Academy</b><br>WhatsApp <a href="https://wa.me/919096699648">90966 99648</a><br><a href="https://t.me/+RW-AwqvEdgo5NDBl" target="_blank" rel="noopener">Join us on Telegram</a></div>
+  <div><p>For educational and informational purposes only. Global Trading Academy does not provide investment or financial advice, guaranteed returns or profit guarantees.</p><p>Forex trading involves market risk. Please understand the risks before participating.</p></div>
+</div></footer>
+<div class="dock"><a href="https://wa.me/919096699648" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/+RW-AwqvEdgo5NDBl" target="_blank" rel="noopener">Telegram</a></div>
+
+<script>
+{
+const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)],UP='#16c79a',DN='#ff5257';
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// Menu and current section
+const menu=o=>{$('nav').classList.toggle('open',o);$('menu').setAttribute('aria-expanded',o)};
+$('menu').onclick=()=>menu(!$('nav').classList.contains('open'));$('nav').onclick=()=>menu(false);
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)all('#nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50%'});
+all('main section[id]').forEach(s=>spy.observe(s));
+
+// Hero candles (made-up prices)
+const cv=$('sky'),cx=cv.getContext('2d');let bars=[],price=.5,shift=0,seen=true,last=0;
+const step=()=>{const o=price;price=Math.min(.86,Math.max(.14,o+(Math.random()-.485)*.15+(.5-o)*.06));bars.push({o,c:price,h:Math.max(o,price)+Math.random()*.05,l:Math.min(o,price)-Math.random()*.05})};
+for(let i=0;i<90;i++)step();
+const paint=()=>{const d=Math.min(2,devicePixelRatio||1),W=cv.clientWidth,H=cv.clientHeight;if(cv.width!==Math.round(W*d)||cv.height!==Math.round(H*d)){cv.width=Math.round(W*d);cv.height=Math.round(H*d)}
+  cx.setTransform(d,0,0,d,0,0);cx.clearRect(0,0,W,H);cx.strokeStyle='#ffffff12';for(let y=60;y<H;y+=70){cx.beginPath();cx.moveTo(0,y);cx.lineTo(W,y);cx.stroke()}
+  cx.globalAlpha=.27;const y=v=>H-v*H;bars.forEach((b,i)=>{const x=W+26-(bars.length-i)*26-shift+26;if(x<-20)return;cx.fillStyle=b.c>=b.o?UP:DN;cx.fillRect(x+7,y(b.h),2,y(b.l)-y(b.h));cx.fillRect(x,y(Math.max(b.o,b.c)),16,Math.max(3,Math.abs(y(b.o)-y(b.c))))});cx.globalAlpha=1};
+const tick=t=>{if(seen){const dt=Math.min(50,t-last);shift+=dt*.012;if(shift>=26){shift-=26;step();bars.shift()}paint()}last=t;requestAnimationFrame(tick)};
+const vis=new IntersectionObserver(e=>seen=e[0].isIntersecting);vis.observe(cv);
+paint();if(!calm)requestAnimationFrame(tick);
+const heroRo=new ResizeObserver(paint);heroRo.observe(cv);
+
+// Sessions
+const S=[['Sydney','Australia/Sydney',7,16,'#ffc61a'],['Tokyo','Asia/Tokyo',9,18,'#ff7a2f'],['London','Europe/London',8,17,'#16c79a'],['New York','America/New_York',8,17,'#6f8cff']];
+const wall=(d,z)=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:z,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric'}).formatToParts(d).map(x=>[x.type,+x.value]));return Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)/6e4};
+const hm=m=>{m=(m+1440)%1440;const h=Math.floor(m/60),n=m%60;return (h%12||12)+(n?':'+String(n).padStart(2,'0'):'')+(h<12?' am':' pm')};
+const sessions=()=>{const d=new Date(),ist=wall(d,'Asia/Kolkata'),now=ist%1440;
+  $('now').textContent=d.toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit'});
+  $('lanes').innerHTML=S.map(([n,z,a,b,c])=>{const loc=wall(d,z),day=new Date(loc*6e4).getUTCDay(),m=loc%1440,open=day>0&&day<6&&m>=a*60&&m<b*60,off=ist-loc,s=(a*60+off+1440)%1440,len=(b-a)*60;
+    const seg=(x,w)=>`<i style="left:${x/14.4}%;width:${w/14.4}%;background:${c}"></i>`,wrap=s+len-1440;
+    return `<div class="lane${open?' open':''}"><b>${n}<span>${open?'Open now':'Closed'}</span></b><div class="trk">${wrap>0?seg(s,1440-s)+seg(0,wrap):seg(s,len)}<u style="left:${now/14.4}%"></u></div><span class="st">${hm(s)} to ${hm(s+len)}</span></div>`}).join('')};
+sessions();setInterval(sessions,15000);
+
+// Candle drawing: each candle is [open, high, low, close] on a 0-100 scale
+const kit=(svg,cs,mark)=>{const W=svg.clientWidth||400,H=svg.clientHeight||240,g=Math.min(58,(W-20)/cs.length),x0=W/2-g*cs.length/2,y=v=>H-10-v/100*(H-20);
+  svg.innerHTML=(mark?`<rect x="${x0+g*(cs.length-mark)}" y="2" width="${g*mark}" height="${H-4}" rx="6" fill="#ffffff1c"/>`:'')+cs.map(([o,h,l,c],i)=>{const x=x0+g*(i+.5),f=c>=o?UP:DN;return `<path d="M${x} ${y(h)}V${y(l)}" stroke="${f}" stroke-width="3"/><rect x="${x-g*.31}" y="${y(Math.max(o,c))}" width="${g*.62}" height="${Math.max(3,Math.abs(y(o)-y(c)))}" fill="${f}"/>`}).join('')};
+const down=[[92,95,78,80],[80,84,66,68],[69,72,54,56],[56,60,42,44]],up=[[12,26,8,24],[24,38,20,36],[35,50,32,48],[48,62,45,60]];
+const P=[['Hammer',[...down,[34,40,8,39]],1,'A small body with a long lower wick after a fall. Sellers pushed down, then buyers took price back up. Often read as a possible turn upwards.'],
+['Shooting star',[...up,[69,94,62,64]],1,'A small body with a long upper wick after a rise. Buyers pushed up, then lost control. Often read as a possible turn downwards.'],
+['Doji',[...up,[62,80,44,62.5]],1,'Open and close are almost the same. Neither side won, so traders wait for the next candle before deciding what it means.'],
+['Bullish engulfing',[...down.slice(0,3),[50,53,35,38],[34,66,30,62]],2,'A green body completely covers the red body before it. Buyers took over within one candle. Often read as a possible turn upwards.'],
+['Bearish engulfing',[...up.slice(0,3),[52,66,49,64],[68,71,36,40]],2,'A red body completely covers the green body before it. Sellers took over within one candle. Often read as a possible turn downwards.']];
+let cur=0;const pat=()=>{$('pats').innerHTML=P.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===cur}">${p[0]}</button>`).join('');kit($('pat'),P[cur][1],P[cur][2]);$('patsay').textContent=P[cur][3]};
+$('pats').onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;pat();$('pats').children[cur].focus()}};
+
+const one=()=>{const svg=$('candle'),o=42,c=+$('close').value,W=svg.clientWidth||400,H=250,x=W/2,y=v=>H-14-v/100*(H-28),hi=Math.max(82,c),lo=Math.min(22,c),f=c===o?'#fff':c>o?UP:DN;
+  const tag=(v,t,s)=>`<path d="M${x+s*48} ${y(v)}h${s*22}" stroke="#fff"/><text x="${x+s*78}" y="${y(v)+5}" text-anchor="${s>0?'start':'end'}">${t}</text>`;
+  svg.innerHTML=`<path d="M${x} ${y(hi)}V${y(lo)}" stroke="${f}" stroke-width="5"/><rect x="${x-40}" y="${y(Math.max(o,c))}" width="80" height="${Math.max(4,Math.abs(y(c)-y(o)))}" fill="${f}"/>`+tag(hi,'High',1)+tag(lo,'Low',1)+tag(o,'Open',-1)+(Math.abs(c-o)<8?(c===o?'':tag(c,'Close',1)):tag(c,'Close',-1));
+  $('say').textContent=c===o?'Open and close match. Neither side finished ahead.':c>o?'Closed above the open, so the candle is green. Buyers finished ahead.':'Closed below the open, so the candle is red. Sellers finished ahead.'};
+$('close').oninput=one;
+
+// Quiz
+let order=[],qi=0,score=0,done=false;const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ask=()=>{done=false;const k=order[qi];$('qh').textContent='Which pattern ends this chart?';kit($('qsvg'),P[k][1],P[k][2]);
+  $('qopts').innerHTML=mix([k,...mix(P.keys()).filter(i=>i!==k).slice(0,2)]).map(i=>`<button data-i="${i}">${P[i][0]}</button>`).join('');$('qsay').textContent=`Chart ${qi+1} of ${P.length}. Score ${score}.`;$('qnext').style.visibility='hidden'};
+const start=()=>{order=mix(P.keys());qi=score=0;ask()};
+$('qopts').onclick=e=>{const b=e.target.closest('button');if(!b||done)return;done=true;const k=order[qi],ok=+b.dataset.i===k;score+=ok;for(const x of $('qopts').children)if(+x.dataset.i===k)x.className='yes';if(!ok)b.className='no';
+  const end=qi===P.length-1;$('qsay').textContent=(ok?'Correct. ':`This is the ${P[k][0].toLowerCase()}. `)+(end?`You scored ${score} out of ${P.length}.`:`Score ${score}.`);$('qnext').textContent=end?'Start again':'Next chart';$('qnext').style.visibility='visible'};
+$('qnext').onclick=()=>{if(++qi>=P.length)start();else ask()};start();
+
+// Risk simulator
+const inr=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+const sim=()=>{const r=+$('rk').value,n=+$('ls').value,f=(1-r/100)**n,svg=$('curve'),W=svg.clientWidth||460,H=270,L=8,R=12,T=26,B=28,X=i=>L+i/n*(W-L-R),Y=v=>T+(1-v)*(H-T-B),pts=[...Array(n+1).keys()].map(i=>[X(i),Y((1-r/100)**i)]);
+  $('rko').textContent=r+'%';$('lso').textContent=n;$('left').textContent=inr(1e5*f);const g=(1/f-1)*100;$('need').textContent=(g<10?g.toFixed(1):Math.round(g))+'%';
+  svg.innerHTML=[1,.5].map(v=>`<path d="M${L} ${Y(v)}H${W-R}" stroke="#0a123833" stroke-dasharray="4 5"/><text x="${v===1?W-R:L+6}" y="${v===1?Y(v)-7:Y(v)+18}" text-anchor="${v===1?'end':'start'}">${inr(v*1e5)}</text>`).join('')+`<path d="M${pts.map(p=>p.join(' ')).join('L')}V${Y(0)}H${L}Z" fill="#1a3df026"/><path d="M${pts.map(p=>p.join(' ')).join('L')}" fill="none" stroke="#1a3df0" stroke-width="4" stroke-linejoin="round"/>`+pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="${i===n?7:3.5}" fill="${i===n?'#c81e2c':'#1a3df0'}"/>`).join('')+`<path d="M${L} ${Y(0)}H${W-R}" stroke="#0a1238"/><text x="${L}" y="${H-7}">Start</text><text x="${W-R}" y="${H-7}" text-anchor="end">After ${n} ${n===1?'loss':'losses'}</text>`};
+$('rk').oninput=$('ls').oninput=sim;
+let wide=0;const ro=new ResizeObserver(()=>{if(innerWidth===wide)return;wide=innerWidth;one();pat();sim();kit($('qsvg'),P[order[qi]][1],P[order[qi]][2])});ro.observe(document.body);one();pat();sim();
+
+// Photos
+all('[data-zoom]').forEach(b=>b.onclick=()=>{const i=$('zoom').querySelector('img'),s=b.querySelector('img');i.src=s.src;i.alt=s.alt;$('zoom').showModal()});
+$('shut').onclick=()=>$('zoom').close();$('zoom').onclick=e=>{if(e.target===$('zoom'))$('zoom').close()};
+
+// Registration message
+const link=()=>{const n=$('name').value.trim();$('send').href='https://wa.me/919096699648?text='+encodeURIComponent(`Hello Global Trading Academy,${n?` my name is ${n}.`:''} ${$('level').value}. I want to learn: ${$('want').value}. Please share the next batch dates and fees.`)};
+$('form').oninput=$('form').onchange=link;$('form').onsubmit=e=>{e.preventDefault();link();$('send').focus()};link();
+}
+</script>
+</body>
+</html>
